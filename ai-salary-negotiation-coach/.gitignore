@@ -1,0 +1,46 @@
+# Environment variables
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env.local
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Database
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.next/
+out/
+
+# Logs
+*.log
+
+# ── DO NOT IGNORE (tracked files) ──
+# The following files should be committed to the repo:
+#   - AI_Salary_Negotiation_Coach_Copilot_Prompt.md
+#   - code_explainer.md
